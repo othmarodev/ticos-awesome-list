@@ -85,6 +85,7 @@
 - [Horariu](https://github.com/UCR-Projects/Horariu): Genera horarios de clases sin choques (UCR). ✅ 2026-12
 - [ixpantia](https://github.com/ixpantia): Consultora de ciencia de datos con más de 50 repos abiertos; destaca faucet, para desplegar aplicaciones R. ✅ 2026-12
 - [Thrust](https://github.com/thrustlang): Lenguaje de sistemas de tipado estático y su compilador thrustc (GPL-3.0, activo). ✅ 2026-12
+- [Attestto](https://github.com/Attestto-com): Infraestructura de identidad descentralizada: métodos DID, credenciales verificables y herramientas abiertas. ✅ 2026-12
 
 ## Comunidades y eventos
 
