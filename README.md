@@ -68,7 +68,7 @@
 - [Costa Rica IBAN](https://github.com/jeanlescure/costa-rica-iban): Extraer y validar números IBAN costarricenses. ✅ 2026-12
 - [ticorates](https://github.com/jonach1998/ticorates): API de tipo de cambio basada en BCCR, con servidor MCP. ✅ 2026-12
 - [bccr-fetcher](https://github.com/ariasj07/bccr-fetcher): Descarga datos económicos publicados por el BCCR con Python. ✅ 2026-12
-- [indicadores-economicos-bccr](https://github.com/Estlopacu/indicadores-economicos-bccr): Tipo de cambio del dólar desde el servicio web del BCCR (npm). ✅ 2026-12
+- [indicadores-economicos-bccr](https://github.com/Estlopacu/indicadores-economicos-bccr): Tipo de cambio del dólar desde el servicio web del BCCR (npm) (sin cambios desde 2022). ✅ 2026-12
 - [mojitowp/exchange-rate](https://github.com/mojitowp/exchange-rate): Tipo de cambio de Hacienda y BCCR en PHP. ✅ 2026-12
 - [Supermarkets scraper](https://github.com/mata649/costa_rica_supermarkets_scrapper): Pipeline Scrapy y Airflow para precios de supermercados. ✅ 2026-12
 - [public-apis-cr](https://github.com/ruiznorlan/public-apis-cr): Lista colectiva de APIs abiertas de Costa Rica. ✅ 2026-12
