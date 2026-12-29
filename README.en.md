@@ -119,6 +119,7 @@ English · [Español](README.md)
 - [Buses GTFS](https://github.com/tropicalizacion/buses): GTFS data for public transport. ✅ 2026-12
 - [Cofiblocks](https://github.com/Vagabonds-Labs/cofiblocks): Coffee marketplace on Starknet. ✅ 2026-12
 - [Tropicalización de la tecnología](https://github.com/tropicalizacion): UCR community-service group behind the farmers' markets, buses and other open projects. ✅ 2026-12
+- [Laboratorio de Sistemas Inteligentes de Movilidad](https://github.com/simovilab): Research lab with 72 open repos on public transport and GTFS data. ✅ 2026-12
 
 ## How it is maintained
 
