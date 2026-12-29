@@ -30,3 +30,34 @@ jobs:
           title: "Enlaces muertos / Broken links"
           content-filepath: lychee/out.md
           labels: links
+
+  deep:
+    # Lo que lychee no ve: paginas que dan 200 pero no existen, y repos borrados o archivados.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Soft-404 y repos de GitHub
+        id: deep
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          {
+            echo "## Chequeo profundo / Deep check"
+            echo '```'
+            python3 -I scripts/check_soft404.py; echo "soft404=$?" > rc.txt
+            python3 -I scripts/check_github.py; echo "github=$?" >> rc.txt
+            echo '```'
+          } > deep.md 2>&1
+          cat deep.md
+          if grep -q '=1' rc.txt; then echo "bad=1" >> "$GITHUB_OUTPUT"; else echo "bad=0" >> "$GITHUB_OUTPUT"; fi
+      - name: Fallar en PR si hay problemas
+        if: github.event_name == 'pull_request' && steps.deep.outputs.bad == '1'
+        run: exit 1
+      - name: Abrir issue si hay problemas
+        if: github.event_name != 'pull_request' && steps.deep.outputs.bad == '1'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Páginas caídas o repos archivados / Dead pages or archived repos"
+          content-filepath: deep.md
+          labels: links
