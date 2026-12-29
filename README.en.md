@@ -109,6 +109,7 @@ English · [Español](README.md)
 - [PyX](https://github.com/improbabilidades/PyX): Python tutorials for data analysis (UCR, CC0). ✅ 2026-12
 - [EC4301 Macroeconometría](https://github.com/randall-romero/EC4301): Macroeconometrics course materials from UCR. ✅ 2026-12
 - [INA](https://www.ina.ac.cr/): National learning institute, free technical training. ✅ 2026-12
+- [Capacítate para el empleo](https://capacitateparaelempleo.org/): Free online courses in job skills, in partnership with INA. ✅ 2026-12
 
 ## Costa Rican open source projects
 

@@ -109,6 +109,7 @@
 - [PyX](https://github.com/improbabilidades/PyX): Tutoriales de Python para análisis de datos (UCR, CC0). ✅ 2026-12
 - [EC4301 Macroeconometría](https://github.com/randall-romero/EC4301): Material del curso de macroeconometría de la UCR. ✅ 2026-12
 - [INA](https://www.ina.ac.cr/): Instituto Nacional de Aprendizaje, formación técnica gratuita. ✅ 2026-12
+- [Capacítate para el empleo](https://capacitateparaelempleo.org/): Cursos virtuales gratuitos en competencias productivas, en alianza con el INA. ✅ 2026-12
 
 ## Proyectos open source de Costa Rica
 
