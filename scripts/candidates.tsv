@@ -47,7 +47,7 @@ data	bccr-fetcher	https://github.com/ariasj07/bccr-fetcher	Descarga datos econó
 data	indicadores-economicos-bccr	https://github.com/Estlopacu/indicadores-economicos-bccr	Tipo de cambio del dólar desde el servicio web del BCCR (npm) (sin cambios desde 2022).	USD exchange rate from the BCCR web service (npm) (no changes since 2022).	gh
 data	mojitowp/exchange-rate	https://github.com/mojitowp/exchange-rate	Tipo de cambio de Hacienda y BCCR en PHP.	Hacienda and BCCR exchange rate in PHP.	gh
 data	Supermarkets scraper	https://github.com/mata649/costa_rica_supermarkets_scrapper	Pipeline Scrapy y Airflow para precios de supermercados.	Scrapy and Airflow pipeline for supermarket prices.	gh
-data	public-apis-cr	https://github.com/ruiznorlan/public-apis-cr	Lista colectiva de APIs abiertas de Costa Rica.	Community list of open APIs from Costa Rica.	gh
+data	public-apis-cr	https://github.com/ruiznorlan/public-apis-cr	Lista colectiva de APIs abiertas de Costa Rica (sin cambios desde 2024).	Community list of open APIs from Costa Rica (no changes since 2024).	gh
 tools	CRTaxes2026	https://github.com/fabian7593/CRTaxes2026	Calculadora de impuestos y cargas sociales para independientes.	Tax and social-contribution calculator for freelancers.	gh
 tools	attestto-trust	https://github.com/Attestto-com/attestto-trust	Espejo de las raíces de confianza X.509 para verificar firmas.	Mirror of national X.509 trust roots to verify signatures.	gh
 tools	instaladoresFirmaDigitalCR	https://github.com/luisza/instaladoresFirmaDigitalCR	Instaladores de firma digital para Linux.	Digital-signature installers for Linux.	gh

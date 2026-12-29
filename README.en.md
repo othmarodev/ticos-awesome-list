@@ -71,7 +71,7 @@ English · [Español](README.md)
 - [indicadores-economicos-bccr](https://github.com/Estlopacu/indicadores-economicos-bccr): USD exchange rate from the BCCR web service (npm) (no changes since 2022). ✅ 2026-12
 - [mojitowp/exchange-rate](https://github.com/mojitowp/exchange-rate): Hacienda and BCCR exchange rate in PHP. ✅ 2026-12
 - [Supermarkets scraper](https://github.com/mata649/costa_rica_supermarkets_scrapper): Scrapy and Airflow pipeline for supermarket prices. ✅ 2026-12
-- [public-apis-cr](https://github.com/ruiznorlan/public-apis-cr): Community list of open APIs from Costa Rica. ✅ 2026-12
+- [public-apis-cr](https://github.com/ruiznorlan/public-apis-cr): Community list of open APIs from Costa Rica (no changes since 2024). ✅ 2026-12
 
 ## Libraries and tools by ticos
 
