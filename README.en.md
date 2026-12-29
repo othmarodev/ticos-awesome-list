@@ -110,7 +110,7 @@ English · [Español](README.md)
 ## Costa Rican open source projects
 
 - [Ferias del agricultor](https://github.com/tropicalizacion/ferias): Farmers' markets directory (UCR community service project). ✅ 2026-12
-- [bUCR](https://github.com/simovilab/bucr-web): UCR internal bus website. ✅ 2026-12
+- [bUCR](https://github.com/simovilab/bucr-web): UCR internal bus website (no changes since 2024). ✅ 2026-12
 - [Buses GTFS](https://github.com/tropicalizacion/buses): GTFS data for public transport. ✅ 2026-12
 - [Cofiblocks](https://github.com/Vagabonds-Labs/cofiblocks): Coffee marketplace on Starknet. ✅ 2026-12
 - [Tropicalización de la tecnología](https://github.com/tropicalizacion): UCR community-service group behind the farmers' markets, buses and other open projects. ✅ 2026-12

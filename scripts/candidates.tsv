@@ -66,7 +66,7 @@ learn	PyX	https://github.com/improbabilidades/PyX	Tutoriales de Python para aná
 learn	EC4301 Macroeconometría	https://github.com/randall-romero/EC4301	Material del curso de macroeconometría de la UCR.	Macroeconometrics course materials from UCR.	gh
 learn	INA	https://www.ina.ac.cr/	Instituto Nacional de Aprendizaje, formación técnica gratuita.	National learning institute, free technical training.	web
 oss	Ferias del agricultor	https://github.com/tropicalizacion/ferias	Sitio con ferias del agricultor del país (TCU, UCR).	Farmers' markets directory (UCR community service project).	gh
-oss	bUCR	https://github.com/simovilab/bucr-web	Sitio del bus interno de la UCR.	UCR internal bus website.	gh
+oss	bUCR	https://github.com/simovilab/bucr-web	Sitio del bus interno de la UCR (sin cambios desde 2024).	UCR internal bus website (no changes since 2024).	gh
 oss	Buses GTFS	https://github.com/tropicalizacion/buses	Información GTFS del transporte público.	GTFS data for public transport.	gh
 oss	Cofiblocks	https://github.com/Vagabonds-Labs/cofiblocks	Marketplace de café con Starknet.	Coffee marketplace on Starknet.	gh
 com	Ethereum Costa Rica	https://github.com/Ethereum-Costa-Rica/ethereum.cr	Repositorio del sitio de la comunidad Ethereum Costa Rica.	Repository of the Ethereum Costa Rica community site.	gh
