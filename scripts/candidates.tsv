@@ -41,7 +41,6 @@ inv	aazcast/haciendacostarica-signer	https://github.com/aazcast/haciendacostaric
 data	cr-division-politica	https://github.com/bernethe/cr-division-politica	JSON de provincias, cantones y distritos.	JSON of provinces, cantons and districts.	gh
 data	CR_distritos_geojson	https://github.com/schweini/CR_distritos_geojson	Provincias, cantones y distritos en GeoJSON (2020).	Provinces, cantons and districts as GeoJSON (2020).	gh
 data	divisiones-territoriales-data	https://github.com/investigacion/divisiones-territoriales-data	División territorial en CSV y JSON con códigos oficiales (2015).	Territorial divisions in CSV and JSON with official codes (2015).	gh
-data	Base de datos territorial (MySQL)	https://github.com/EymerLopez/Base-de-Datos-Territorial-de-Costa-Rica	División territorial como scripts SQL.	Territorial divisions as SQL scripts.	gh
 data	Costa Rica IBAN	https://github.com/jeanlescure/costa-rica-iban	Extraer y validar números IBAN costarricenses.	Extract and validate Costa Rican IBAN numbers.	gh
 data	ticorates	https://github.com/jonach1998/ticorates	API de tipo de cambio basada en BCCR, con servidor MCP.	Exchange-rate API based on BCCR, with an MCP server.	gh
 data	bccr-fetcher	https://github.com/ariasj07/bccr-fetcher	Descarga datos económicos publicados por el BCCR con Python.	Download BCCR economic data with Python.	gh

@@ -65,7 +65,6 @@ English · [Español](README.md)
 - [cr-division-politica](https://github.com/bernethe/cr-division-politica): JSON of provinces, cantons and districts. ✅ 2026-12
 - [CR_distritos_geojson](https://github.com/schweini/CR_distritos_geojson): Provinces, cantons and districts as GeoJSON (2020). ✅ 2026-12
 - [divisiones-territoriales-data](https://github.com/investigacion/divisiones-territoriales-data): Territorial divisions in CSV and JSON with official codes (2015). ✅ 2026-12
-- [Base de datos territorial (MySQL)](https://github.com/EymerLopez/Base-de-Datos-Territorial-de-Costa-Rica): Territorial divisions as SQL scripts. ✅ 2026-12
 - [Costa Rica IBAN](https://github.com/jeanlescure/costa-rica-iban): Extract and validate Costa Rican IBAN numbers. ✅ 2026-12
 - [ticorates](https://github.com/jonach1998/ticorates): Exchange-rate API based on BCCR, with an MCP server. ✅ 2026-12
 - [bccr-fetcher](https://github.com/ariasj07/bccr-fetcher): Download BCCR economic data with Python. ✅ 2026-12
