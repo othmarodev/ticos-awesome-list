@@ -110,6 +110,7 @@
 - [EC4301 Macroeconometría](https://github.com/randall-romero/EC4301): Material del curso de macroeconometría de la UCR. ✅ 2026-12
 - [INA](https://www.ina.ac.cr/): Instituto Nacional de Aprendizaje, formación técnica gratuita. ✅ 2026-12
 - [Capacítate para el empleo](https://capacitateparaelempleo.org/): Cursos virtuales gratuitos en competencias productivas, en alianza con el INA. ✅ 2026-12
+- [CR Aprende](https://craprende.ucr.ac.cr/): Cursos virtuales gratuitos de las universidades públicas, coordinados por la UCR. ✅ 2026-12
 
 ## Proyectos open source de Costa Rica
 
