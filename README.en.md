@@ -84,6 +84,7 @@ English · [Español](README.md)
 - [costa-rica-law](https://github.com/lexifina/costa-rica-law): The country's legislation as git history. ✅ 2026-12
 - [Horariu](https://github.com/UCR-Projects/Horariu): Generates conflict-free class schedules (UCR). ✅ 2026-12
 - [ixpantia](https://github.com/ixpantia): Data science consultancy with 50+ open repos; best known for faucet, which deploys R applications. ✅ 2026-12
+- [Thrust](https://github.com/thrustlang): Statically typed systems language and its thrustc compiler (GPL-3.0, active). ✅ 2026-12
 
 ## Communities and events
 
