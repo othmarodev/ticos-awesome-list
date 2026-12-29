@@ -46,7 +46,6 @@
 - [OVSICORI-UNA](https://www.ovsicori.una.ac.cr/): Observatorio de volcanes y sismología. ✅ 2026-12
 - [Red Sismológica Nacional (UCR)](https://rsn.ucr.ac.cr/): Sismos recientes y datos sísmicos. ✅ 2026-12
 - [Correos de Costa Rica](https://correos.go.cr/): Servicios postales, códigos postales y rastreo. ✅ 2026-12
-- [Procomer](https://www.procomer.com/): Promotora de comercio exterior; directorio de exportadores. ✅ 2026-12
 
 ## Facturación electrónica
 
@@ -86,8 +85,6 @@
 - [pymexpress](https://github.com/mojitowp/pymexpress): Cliente PHP del web service Pymexpress de Correos. ✅ 2026-12
 - [costa-rica-law](https://github.com/lexifina/costa-rica-law): La legislación del país como historial de git. ✅ 2026-12
 - [Horariu](https://github.com/UCR-Projects/Horariu): Genera horarios de clases sin choques (UCR). ✅ 2026-12
-- [Voto Informado CR 2026](https://github.com/brolag/voto-informado-cr-2026): CLI para investigar candidatos presidenciales. ✅ 2026-12
-- [Planes de gobierno 2026](https://github.com/PixelTowers/eleccionescostarica2026): Comparador de planes de gobierno de los partidos. ✅ 2026-12
 
 ## Comunidades y eventos
 
@@ -97,7 +94,7 @@
 - [web3cr](https://web3cr.com/): Comunidad web3 de Costa Rica. ✅ 2026-12
 - [San Carlos R User Group](https://github.com/SCRUG/SCRUG.github.io): Grupo de usuarios de R de la Zona Norte. ✅ 2026-12
 - [Papers We Love Costa Rica](https://github.com/papers-we-love/costa-rica): Capítulo local de Papers We Love. ✅ 2026-12
-- [Ethereum Costa Rica (sitio)](https://github.com/Ethereum-Costa-Rica/ethereum.cr): Sitio oficial de la comunidad Ethereum Costa Rica. ✅ 2026-12
+- [Ethereum Costa Rica](https://github.com/Ethereum-Costa-Rica/ethereum.cr): Repositorio del sitio de la comunidad Ethereum Costa Rica. ✅ 2026-12
 
 ## Empleo y empresas
 
@@ -110,13 +107,6 @@
 - [PyX](https://github.com/improbabilidades/PyX): Tutoriales de Python para análisis de datos (UCR, CC0). ✅ 2026-12
 - [EC4301 Macroeconometría](https://github.com/randall-romero/EC4301): Material del curso de macroeconometría de la UCR. ✅ 2026-12
 - [INA](https://www.ina.ac.cr/): Instituto Nacional de Aprendizaje, formación técnica gratuita. ✅ 2026-12
-- [TEC](https://www.tec.ac.cr/): Instituto Tecnológico de Costa Rica. ✅ 2026-12
-- [UCR](https://www.ucr.ac.cr/): Universidad de Costa Rica. ✅ 2026-12
-- [UNA](https://www.una.ac.cr/): Universidad Nacional. ✅ 2026-12
-- [UNED](https://www.uned.ac.cr/): Universidad Estatal a Distancia. ✅ 2026-12
-- [UTN](https://www.utn.ac.cr/): Universidad Técnica Nacional. ✅ 2026-12
-- [Universidad Cenfotec](https://www.ucenfotec.ac.cr/): Universidad especializada en tecnología. ✅ 2026-12
-- [Fundación Omar Dengo](https://fod.ac.cr/): Educación y tecnología para jóvenes. ✅ 2026-12
 
 ## Proyectos open source de Costa Rica
 
@@ -124,9 +114,6 @@
 - [bUCR](https://github.com/simovilab/bucr-web): Sitio del bus interno de la UCR. ✅ 2026-12
 - [Buses GTFS](https://github.com/tropicalizacion/buses): Información GTFS del transporte público. ✅ 2026-12
 - [Cofiblocks](https://github.com/Vagabonds-Labs/cofiblocks): Marketplace de café con Starknet. ✅ 2026-12
-- [pokeke-calculator](https://github.com/pauloarayasantiago/pokeke-calculator): Calculadora de costos de importar cajas de cartas desde Japón. ✅ 2026-12
-- [ExpoGenio2025](https://github.com/ceshez/ExpoGenio2025): Constructor visual de sitios para PYMEs. ✅ 2026-12
-- [MatriculaLibre](https://github.com/EmmanuelPerezP/MatriculaLibre): Extensión de Chrome para matrícula del TEC (2020). ✅ 2026-12
 
 ## Cómo se mantiene
 

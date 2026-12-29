@@ -58,8 +58,6 @@ tools	laravel-bac	https://github.com/ensensis/laravel-bac	Paquete Laravel para e
 tools	pymexpress	https://github.com/mojitowp/pymexpress	Cliente PHP del web service Pymexpress de Correos.	PHP client for the Correos Pymexpress web service.	gh
 tools	costa-rica-law	https://github.com/lexifina/costa-rica-law	La legislación del país como historial de git.	The country's legislation as git history.	gh
 tools	Horariu	https://github.com/UCR-Projects/Horariu	Genera horarios de clases sin choques (UCR).	Generates conflict-free class schedules (UCR).	gh
-tools	Voto Informado CR 2026	https://github.com/brolag/voto-informado-cr-2026	CLI para investigar candidatos presidenciales.	CLI to research presidential candidates.	gh
-tools	Planes de gobierno 2026	https://github.com/PixelTowers/eleccionescostarica2026	Comparador de planes de gobierno de los partidos.	Party government-plan comparison.	gh
 com	Costa Rica JS	https://github.com/costaricajs/costaricajs.github.io	Blog y comunidad de JavaScript de Costa Rica.	Costa Rica JavaScript blog and community.	gh
 com	Comunidad de Software Libre UCR	https://softwarelibre.ucr.ac.cr/	Comunidad de software libre de la Universidad de Costa Rica.	Free-software community at the University of Costa Rica.	web
 com	DevOps + Cloud Native Costa Rica	https://github.com/CRDevOpsCloudNative/comunidad	Documentación de la comunidad DevOps y Cloud Native.	DevOps and Cloud Native community docs.	gh
@@ -69,22 +67,11 @@ com	Papers We Love Costa Rica	https://github.com/papers-we-love/costa-rica	Capí
 jobs	hiring-in-cr	https://github.com/dfernandeza/hiring-in-cr	Empresas que contratan ingenieros de software desde Costa Rica (actualizado por última vez en 2023).	Companies hiring software engineers from Costa Rica (last updated in 2023).	gh
 jobs	CAMTIC	https://camtic.org/	Directorio de empresas tecnológicas afiliadas.	Directory of member tech companies.	web
 jobs	CINDE	https://www.cinde.org/	Empresas multinacionales que operan en el país.	Multinational companies operating in the country.	web
-gov	Procomer	https://www.procomer.com/	Promotora de comercio exterior; directorio de exportadores.	Foreign trade promoter; exporters directory.	web
 learn	PyX	https://github.com/improbabilidades/PyX	Tutoriales de Python para análisis de datos (UCR, CC0).	Python tutorials for data analysis (UCR, CC0).	gh
 learn	EC4301 Macroeconometría	https://github.com/randall-romero/EC4301	Material del curso de macroeconometría de la UCR.	Macroeconometrics course materials from UCR.	gh
 learn	INA	https://www.ina.ac.cr/	Instituto Nacional de Aprendizaje, formación técnica gratuita.	National learning institute, free technical training.	web
-learn	TEC	https://www.tec.ac.cr/	Instituto Tecnológico de Costa Rica.	Costa Rica Institute of Technology.	web
-learn	UCR	https://www.ucr.ac.cr/	Universidad de Costa Rica.	University of Costa Rica.	web
-learn	UNA	https://www.una.ac.cr/	Universidad Nacional.	National University.	web
-learn	UNED	https://www.uned.ac.cr/	Universidad Estatal a Distancia.	Open distance university.	web
-learn	UTN	https://www.utn.ac.cr/	Universidad Técnica Nacional.	National Technical University.	web
-learn	Universidad Cenfotec	https://www.ucenfotec.ac.cr/	Universidad especializada en tecnología.	Technology-focused university.	web
-learn	Fundación Omar Dengo	https://fod.ac.cr/	Educación y tecnología para jóvenes.	Education and technology for young people.	web
 oss	Ferias del agricultor	https://github.com/tropicalizacion/ferias	Sitio con ferias del agricultor del país (TCU, UCR).	Farmers' markets directory (UCR community service project).	gh
 oss	bUCR	https://github.com/simovilab/bucr-web	Sitio del bus interno de la UCR.	UCR internal bus website.	gh
 oss	Buses GTFS	https://github.com/tropicalizacion/buses	Información GTFS del transporte público.	GTFS data for public transport.	gh
 oss	Cofiblocks	https://github.com/Vagabonds-Labs/cofiblocks	Marketplace de café con Starknet.	Coffee marketplace on Starknet.	gh
-oss	pokeke-calculator	https://github.com/pauloarayasantiago/pokeke-calculator	Calculadora de costos de importar cajas de cartas desde Japón.	Cost calculator for importing card boxes from Japan.	gh
-oss	ExpoGenio2025	https://github.com/ceshez/ExpoGenio2025	Constructor visual de sitios para PYMEs.	Visual site builder for small businesses.	gh
-oss	MatriculaLibre	https://github.com/EmmanuelPerezP/MatriculaLibre	Extensión de Chrome para matrícula del TEC (2020).	Chrome extension to help TEC enrollment (2020).	gh
-com	Ethereum Costa Rica (sitio)	https://github.com/Ethereum-Costa-Rica/ethereum.cr	Sitio oficial de la comunidad Ethereum Costa Rica.	Official site of the Ethereum Costa Rica community.	gh
+com	Ethereum Costa Rica	https://github.com/Ethereum-Costa-Rica/ethereum.cr	Repositorio del sitio de la comunidad Ethereum Costa Rica.	Repository of the Ethereum Costa Rica community site.	gh
