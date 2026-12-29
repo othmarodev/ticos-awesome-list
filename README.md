@@ -102,6 +102,7 @@
 - [CAMTIC](https://camtic.org/): Directorio de empresas tecnológicas afiliadas. ✅ 2026-12
 - [CINDE](https://www.cinde.org/): Empresas multinacionales que operan en el país. ✅ 2026-12
 - [Agencia Nacional de Empleo (ANE)](https://ane.cr/): Plataforma oficial del MTSS y el INA con vacantes y orientación laboral gratuita. ✅ 2026-12
+- [MTSS: Empleo y Formación](https://mtss.go.cr/empleo-formacion): Programas de empleo y formación del Ministerio de Trabajo. ✅ 2026-12
 
 ## Aprender
 

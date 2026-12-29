@@ -102,6 +102,7 @@ English · [Español](README.md)
 - [CAMTIC](https://camtic.org/): Directory of member tech companies. ✅ 2026-12
 - [CINDE](https://www.cinde.org/): Multinational companies operating in the country. ✅ 2026-12
 - [Agencia Nacional de Empleo (ANE)](https://ane.cr/): Official MTSS and INA platform with job listings and free job guidance. ✅ 2026-12
+- [MTSS: Empleo y Formación](https://mtss.go.cr/empleo-formacion): Employment and training programs of the Ministry of Labor. ✅ 2026-12
 
 ## Learn
 
