@@ -79,7 +79,7 @@
 - [attestto-trust](https://github.com/Attestto-com/attestto-trust): Espejo de las raíces de confianza X.509 para verificar firmas. ✅ 2026-12
 - [instaladoresFirmaDigitalCR](https://github.com/luisza/instaladoresFirmaDigitalCR): Instaladores de firma digital para Linux. ✅ 2026-12
 - [lector_Android (cédula)](https://github.com/cedulacr/lector_Android): App Android para leer el código PDF417 de la cédula (2019). ✅ 2026-12
-- [Python-Datos-Cedula-Costa-Rica](https://github.com/lateraluz/Python-Datos-Cedula-Costa-Rica): Extrae datos del código PDF417 de la cédula con Python. ✅ 2026-12
+- [Python-Datos-Cedula-Costa-Rica](https://github.com/lateraluz/Python-Datos-Cedula-Costa-Rica): Extrae datos del código PDF417 de la cédula con Python (sin cambios desde 2023). ✅ 2026-12
 - [pymexpress](https://github.com/mojitowp/pymexpress): Cliente PHP del web service Pymexpress de Correos. ✅ 2026-12
 - [costa-rica-law](https://github.com/lexifina/costa-rica-law): La legislación del país como historial de git. ✅ 2026-12
 - [Horariu](https://github.com/UCR-Projects/Horariu): Genera horarios de clases sin choques (UCR). ✅ 2026-12
