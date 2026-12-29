@@ -109,6 +109,7 @@
 - [INA](https://www.ina.ac.cr/): Instituto Nacional de Aprendizaje, formación técnica gratuita. ✅ 2026-12
 - [Capacítate para el empleo](https://capacitateparaelempleo.org/): Cursos virtuales gratuitos en competencias productivas, en alianza con el INA. ✅ 2026-12
 - [CR Aprende](https://craprende.ucr.ac.cr/): Cursos virtuales gratuitos de las universidades públicas, coordinados por la UCR. ✅ 2026-12
+- [Improbabilidades (UCR)](https://github.com/improbabilidades): Material abierto de cursos de probabilidad y señales de la UCR, con los tutoriales PyX (CC0). ✅ 2026-12
 
 ## Proyectos open source de Costa Rica
 

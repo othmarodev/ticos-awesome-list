@@ -109,6 +109,7 @@ English · [Español](README.md)
 - [INA](https://www.ina.ac.cr/): National learning institute, free technical training. ✅ 2026-12
 - [Capacítate para el empleo](https://capacitateparaelempleo.org/): Free online courses in job skills, in partnership with INA. ✅ 2026-12
 - [CR Aprende](https://craprende.ucr.ac.cr/): Free online courses from the public universities, coordinated by UCR. ✅ 2026-12
+- [Improbabilidades (UCR)](https://github.com/improbabilidades): Open course material on probability and signals from UCR, including the PyX tutorials (CC0). ✅ 2026-12
 
 ## Costa Rican open source projects
 
