@@ -118,6 +118,7 @@
 - [bUCR](https://github.com/simovilab/bucr-web): Sitio del bus interno de la UCR. ✅ 2026-12
 - [Buses GTFS](https://github.com/tropicalizacion/buses): Información GTFS del transporte público. ✅ 2026-12
 - [Cofiblocks](https://github.com/Vagabonds-Labs/cofiblocks): Marketplace de café con Starknet. ✅ 2026-12
+- [Tropicalización de la tecnología](https://github.com/tropicalizacion): Trabajo comunal de la UCR: ferias del agricultor, buses y otros proyectos abiertos. ✅ 2026-12
 
 ## Cómo se mantiene
 
