@@ -101,6 +101,7 @@
 - [hiring-in-cr](https://github.com/dfernandeza/hiring-in-cr): Empresas que contratan ingenieros de software desde Costa Rica (actualizado por última vez en 2023). ✅ 2026-12
 - [CAMTIC](https://camtic.org/): Directorio de empresas tecnológicas afiliadas. ✅ 2026-12
 - [CINDE](https://www.cinde.org/): Empresas multinacionales que operan en el país. ✅ 2026-12
+- [Agencia Nacional de Empleo (ANE)](https://ane.cr/): Plataforma oficial del MTSS y el INA con vacantes y orientación laboral gratuita. ✅ 2026-12
 
 ## Aprender
 

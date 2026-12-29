@@ -101,6 +101,7 @@ English · [Español](README.md)
 - [hiring-in-cr](https://github.com/dfernandeza/hiring-in-cr): Companies hiring software engineers from Costa Rica (last updated in 2023). ✅ 2026-12
 - [CAMTIC](https://camtic.org/): Directory of member tech companies. ✅ 2026-12
 - [CINDE](https://www.cinde.org/): Multinational companies operating in the country. ✅ 2026-12
+- [Agencia Nacional de Empleo (ANE)](https://ane.cr/): Official MTSS and INA platform with job listings and free job guidance. ✅ 2026-12
 
 ## Learn
 
