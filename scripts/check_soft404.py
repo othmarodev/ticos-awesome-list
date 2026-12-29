@@ -58,14 +58,21 @@ def main():
     urls = [u for u in urls if not any(r.search(u) for r in skip)]
     bad = 0
     for u in urls:
-        try:
-            st, final, body = fetch(u)
-            found = problems(u, st, final, body)
-        except urllib.error.HTTPError as e:
-            # 403 de bots esta documentado en CONTRIBUTING; otros codigos los ve lychee.
-            found = [] if e.code == 403 else [f"HTTP {e.code}"]
-        except Exception as e:  # sin red, DNS, TLS
-            found = [f"no respondio ({type(e).__name__})"]
+        found = None
+        for intento in range(3):  # los 5xx suelen ser transitorios: reintenta antes de reportar
+            try:
+                st, final, body = fetch(u)
+                found = problems(u, st, final, body)
+            except urllib.error.HTTPError as e:
+                # 403 de bots esta documentado en CONTRIBUTING; otros codigos los ve lychee.
+                found = [] if e.code == 403 else [f"HTTP {e.code}"]
+                if e.code < 500:
+                    break
+            except Exception as e:  # sin red, DNS, TLS
+                found = [f"no respondio ({type(e).__name__})"]
+            if not found or intento == 2:
+                break
+            time.sleep(8)
         for f in found:
             bad += 1
             print(f"SOFT-404  {u}\n          {f}")
