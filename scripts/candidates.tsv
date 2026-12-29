@@ -1,0 +1,90 @@
+# sec	name	url	es	en	src
+gov	Hacienda API: documentación	https://api.hacienda.go.cr/docs	Documentación del API público de Hacienda: tipo de cambio, contribuyentes y catálogo CABYS.	Documentation of Hacienda's public API: exchange rate, taxpayers and the CABYS catalog.	web
+gov	Administración Tributaria Virtual (ATV)	https://atv.hacienda.go.cr/ATV/login.aspx	Portal de Hacienda para trámites y comprobantes electrónicos.	Hacienda's portal for filings and electronic receipts.	web
+gov	Anexos y estructuras de comprobantes	https://atv.hacienda.go.cr/ATV/ComprobanteElectronico/frmAnexosyEstructuras.aspx	Anexos, estructuras y XSD oficiales de los comprobantes electrónicos.	Official annexes, structures and XSD files for e-receipts.	web
+gov	Anexos y estructuras v4.4 (PDF)	https://www.hacienda.go.cr/docs/ANEXOS_Y_ESTRUCTURAS_V4.4.pdf	Documento oficial con los formatos y campos de los comprobantes v4.4.	Official document with the v4.4 receipt formats and fields.	web
+gov	BCCR: indicadores económicos	https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/	Series económicas del Banco Central de Costa Rica.	Economic series from the Central Bank.	web
+gov	BCCR: sistema de pagos y SINPE	https://www.bccr.fi.cr/cr/es/sistema-de-pagos.html	Información oficial del sistema de pagos y SINPE.	Official information about the payments system and SINPE.	web
+gov	CABYS 2025 (BCCR)	https://www.bccr.fi.cr/cr/es/noticias/listado-de-noticias/2025/actualizacion-del-catalogo-de-bienes-y-servicios-cabys-2025.html	Actualización 2025 del catálogo CABYS, con comunicado y archivo de códigos.	2025 update of the CABYS catalog, with press release and code file.	web
+gov	INEC	https://inec.cr/	Estadísticas, censos y encuestas oficiales.	Official statistics, censuses and surveys.	web
+gov	Datos abiertos de Costa Rica	https://datos.go.cr/	Portal de datos abiertos del gobierno.	Government open data portal.	web
+gov	SNIT: datos geoespaciales	https://www.snitcr.go.cr/	Sistema Nacional de Información Territorial, capas geográficas oficiales.	National territorial information system, official geospatial layers.	web
+gov	SCIJ: legislación vigente	http://www.pgrweb.go.cr/scij/	Sistema de información jurídica de la Procuraduría.	Legal information system from the Attorney General's office.	web
+gov	Imprenta Nacional (La Gaceta)	https://www.imprentanacional.go.cr/	Diario oficial La Gaceta y publicaciones oficiales.	Official gazette and public notices.	web
+gov	Poder Judicial	https://pj.poder-judicial.go.cr/	Portal del Poder Judicial.	Judiciary portal.	web
+gov	NEXUS PJ: jurisprudencia	https://nexuspj.poder-judicial.go.cr/	Buscador de jurisprudencia y resoluciones judiciales.	Case law and rulings search.	web
+gov	TSE	https://www.tse.go.cr/	Tribunal Supremo de Elecciones: elecciones y registro civil.	Electoral tribunal: elections and civil registry.	web
+gov	Registro Nacional	https://www.rnpdigital.com/	Registro de propiedades, bienes y sociedades.	Property, assets and company registry.	web
+gov	SICOP: compras públicas	https://www.sicop.go.cr/	Sistema Integrado de Compras Públicas.	Public procurement system.	web
+gov	Contraloría General de la República	https://www.cgr.go.cr/	Fiscalización y datos de presupuesto público.	Public audit and budget data.	web
+gov	ARESEP	https://aresep.go.cr/	Tarifas de combustibles, electricidad, agua y transporte.	Regulated tariffs for fuel, electricity, water and transport.	web
+gov	SUGEF	https://www.sugef.fi.cr/	Superintendencia General de Entidades Financieras.	Financial institutions regulator.	web
+gov	SUTEL	https://sutel.go.cr/	Superintendencia de Telecomunicaciones.	Telecom regulator.	web
+gov	SUPEN	https://www.supen.fi.cr/	Superintendencia de Pensiones.	Pensions regulator.	web
+gov	CCSS	https://www.ccss.sa.cr/	Caja Costarricense de Seguro Social.	Social security fund.	web
+gov	MTSS	https://www.mtss.go.cr/	Ministerio de Trabajo: salarios mínimos y normativa laboral.	Labor ministry: minimum wages and labor rules.	web
+gov	Firma Digital	https://www.bccr.fi.cr/cr/es/firma-digital.html	Firma digital certificada del BCCR: certificados, dispositivos y autoridades certificadoras.	BCCR certified digital signature: certificates, devices and certificate authorities.	web
+gov	IMN: clima	https://www.imn.ac.cr/	Instituto Meteorológico Nacional.	National weather institute.	web
+gov	OVSICORI-UNA	https://www.ovsicori.una.ac.cr/	Observatorio de volcanes y sismología.	Volcano and seismology observatory.	web
+gov	Red Sismológica Nacional (UCR)	https://rsn.ucr.ac.cr/	Sismos recientes y datos sísmicos.	Recent earthquakes and seismic data.	web
+gov	Correos de Costa Rica	https://correos.go.cr/	Servicios postales, códigos postales y rastreo.	Postal services, postal codes and tracking.	web
+inv	CRLibre	https://crlibre.org/	Comunidad de software libre detrás de API_Hacienda.	Free-software community behind API_Hacienda.	web
+inv	CRLibre/API_Hacienda	https://github.com/CRLibre/API_Hacienda	API libre (PHP) para factura electrónica con Hacienda.	Free PHP API for e-invoicing with Hacienda.	gh
+inv	DojoCodingLabs/hacienda-cr	https://github.com/DojoCodingLabs/hacienda-cr	SDK, CLI y servidor MCP en TypeScript para comprobantes v4.4.	TypeScript SDK, CLI and MCP server for v4.4 receipts.	gh
+inv	facturacr/facturar-costa-rica-lib	https://github.com/facturacr/facturar-costa-rica-lib	Librería JS/Node para el API de ATV de Hacienda.	JS/Node library for Hacienda's ATV API.	gh
+inv	josiasmc/facturador-electronico-cr	https://github.com/josiasmc/facturador-electronico-cr	Componente PHP para crear, enviar y almacenar facturas.	PHP component to create, send and store invoices.	gh
+inv	agile-sd/facturacr	https://github.com/agile-sd/facturacr	Procesos de facturación electrónica en Ruby.	E-invoicing processes in Ruby.	gh
+inv	kevinah95/hacienda	https://github.com/kevinah95/hacienda	CLI en Go para el API de Hacienda.	Go CLI for Hacienda's API.	gh
+inv	odoocr/l10n_cr	https://github.com/odoocr/l10n_cr	Localización de Costa Rica y facturación electrónica para Odoo.	Costa Rica localization and e-invoicing for Odoo.	gh
+inv	p3rcha/timbre	https://github.com/p3rcha/timbre	Motor fiscal abierto (AGPL) con CABYS, XSD y firma XAdES.	Open fiscal engine (AGPL) with CABYS, XSD and XAdES signing.	gh
+inv	aazcast/haciendacostarica-signer	https://github.com/aazcast/haciendacostarica-signer	Firmador XAdES-EPES en Node (sin cambios desde 2019).	XAdES-EPES signer in Node (no changes since 2019).	gh
+data	cr-division-politica	https://github.com/bernethe/cr-division-politica	JSON de provincias, cantones y distritos.	JSON of provinces, cantons and districts.	gh
+data	CR_distritos_geojson	https://github.com/schweini/CR_distritos_geojson	Provincias, cantones y distritos en GeoJSON (2020).	Provinces, cantons and districts as GeoJSON (2020).	gh
+data	divisiones-territoriales-data	https://github.com/investigacion/divisiones-territoriales-data	División territorial en CSV y JSON con códigos oficiales (2015).	Territorial divisions in CSV and JSON with official codes (2015).	gh
+data	Base de datos territorial (MySQL)	https://github.com/EymerLopez/Base-de-Datos-Territorial-de-Costa-Rica	División territorial como scripts SQL.	Territorial divisions as SQL scripts.	gh
+data	Costa Rica IBAN	https://github.com/jeanlescure/costa-rica-iban	Extraer y validar números IBAN costarricenses.	Extract and validate Costa Rican IBAN numbers.	gh
+data	ticorates	https://github.com/jonach1998/ticorates	API de tipo de cambio basada en BCCR, con servidor MCP.	Exchange-rate API based on BCCR, with an MCP server.	gh
+data	bccr-fetcher	https://github.com/ariasj07/bccr-fetcher	Descarga datos económicos publicados por el BCCR con Python.	Download BCCR economic data with Python.	gh
+data	indicadores-economicos-bccr	https://github.com/Estlopacu/indicadores-economicos-bccr	Tipo de cambio del dólar desde el servicio web del BCCR (npm).	USD exchange rate from the BCCR web service (npm).	gh
+data	mojitowp/exchange-rate	https://github.com/mojitowp/exchange-rate	Tipo de cambio de Hacienda y BCCR en PHP.	Hacienda and BCCR exchange rate in PHP.	gh
+data	Supermarkets scraper	https://github.com/mata649/costa_rica_supermarkets_scrapper	Pipeline Scrapy y Airflow para precios de supermercados.	Scrapy and Airflow pipeline for supermarket prices.	gh
+data	public-apis-cr	https://github.com/ruiznorlan/public-apis-cr	Lista colectiva de APIs abiertas de Costa Rica.	Community list of open APIs from Costa Rica.	gh
+tools	CRTaxes2026	https://github.com/fabian7593/CRTaxes2026	Calculadora de impuestos y cargas sociales para independientes.	Tax and social-contribution calculator for freelancers.	gh
+tools	attestto-trust	https://github.com/Attestto-com/attestto-trust	Espejo de las raíces de confianza X.509 para verificar firmas.	Mirror of national X.509 trust roots to verify signatures.	gh
+tools	instaladoresFirmaDigitalCR	https://github.com/luisza/instaladoresFirmaDigitalCR	Instaladores de firma digital para Linux.	Digital-signature installers for Linux.	gh
+tools	lector_Android (cédula)	https://github.com/cedulacr/lector_Android	App Android para leer el código PDF417 de la cédula (2019).	Android app to read the cédula's PDF417 code (2019).	gh
+tools	Python-Datos-Cedula-Costa-Rica	https://github.com/lateraluz/Python-Datos-Cedula-Costa-Rica	Extrae datos del código PDF417 de la cédula con Python.	Extract data from the cédula PDF417 code with Python.	gh
+tools	laravel-bac	https://github.com/ensensis/laravel-bac	Paquete Laravel para el e-commerce de BAC Credomatic.	Laravel package for BAC Credomatic e-commerce.	gh
+tools	pymexpress	https://github.com/mojitowp/pymexpress	Cliente PHP del web service Pymexpress de Correos.	PHP client for the Correos Pymexpress web service.	gh
+tools	costa-rica-law	https://github.com/lexifina/costa-rica-law	La legislación del país como historial de git.	The country's legislation as git history.	gh
+tools	Horariu	https://github.com/UCR-Projects/Horariu	Genera horarios de clases sin choques (UCR).	Generates conflict-free class schedules (UCR).	gh
+tools	Voto Informado CR 2026	https://github.com/brolag/voto-informado-cr-2026	CLI para investigar candidatos presidenciales.	CLI to research presidential candidates.	gh
+tools	Planes de gobierno 2026	https://github.com/PixelTowers/eleccionescostarica2026	Comparador de planes de gobierno de los partidos.	Party government-plan comparison.	gh
+com	Costa Rica JS	https://github.com/costaricajs/costaricajs.github.io	Blog y comunidad de JavaScript de Costa Rica.	Costa Rica JavaScript blog and community.	gh
+com	Comunidad de Software Libre UCR	https://softwarelibre.ucr.ac.cr/	Comunidad de software libre de la Universidad de Costa Rica.	Free-software community at the University of Costa Rica.	web
+com	DevOps + Cloud Native Costa Rica	https://github.com/CRDevOpsCloudNative/comunidad	Documentación de la comunidad DevOps y Cloud Native.	DevOps and Cloud Native community docs.	gh
+com	web3cr	https://web3cr.com/	Comunidad web3 de Costa Rica.	Costa Rican web3 community.	web
+com	San Carlos R User Group	https://github.com/SCRUG/SCRUG.github.io	Grupo de usuarios de R de la Zona Norte.	R user group of the northern zone.	gh
+com	Papers We Love Costa Rica	https://github.com/papers-we-love/costa-rica	Capítulo local de Papers We Love.	Local Papers We Love chapter.	gh
+jobs	hiring-in-cr	https://github.com/dfernandeza/hiring-in-cr	Empresas que contratan ingenieros de software desde Costa Rica (actualizado por última vez en 2023).	Companies hiring software engineers from Costa Rica (last updated in 2023).	gh
+jobs	CAMTIC	https://camtic.org/	Directorio de empresas tecnológicas afiliadas.	Directory of member tech companies.	web
+jobs	CINDE	https://www.cinde.org/	Empresas multinacionales que operan en el país.	Multinational companies operating in the country.	web
+gov	Procomer	https://www.procomer.com/	Promotora de comercio exterior; directorio de exportadores.	Foreign trade promoter; exporters directory.	web
+learn	PyX	https://github.com/improbabilidades/PyX	Tutoriales de Python para análisis de datos (UCR, CC0).	Python tutorials for data analysis (UCR, CC0).	gh
+learn	EC4301 Macroeconometría	https://github.com/randall-romero/EC4301	Material del curso de macroeconometría de la UCR.	Macroeconometrics course materials from UCR.	gh
+learn	INA	https://www.ina.ac.cr/	Instituto Nacional de Aprendizaje, formación técnica gratuita.	National learning institute, free technical training.	web
+learn	TEC	https://www.tec.ac.cr/	Instituto Tecnológico de Costa Rica.	Costa Rica Institute of Technology.	web
+learn	UCR	https://www.ucr.ac.cr/	Universidad de Costa Rica.	University of Costa Rica.	web
+learn	UNA	https://www.una.ac.cr/	Universidad Nacional.	National University.	web
+learn	UNED	https://www.uned.ac.cr/	Universidad Estatal a Distancia.	Open distance university.	web
+learn	UTN	https://www.utn.ac.cr/	Universidad Técnica Nacional.	National Technical University.	web
+learn	Universidad Cenfotec	https://www.ucenfotec.ac.cr/	Universidad especializada en tecnología.	Technology-focused university.	web
+learn	Fundación Omar Dengo	https://fod.ac.cr/	Educación y tecnología para jóvenes.	Education and technology for young people.	web
+oss	Ferias del agricultor	https://github.com/tropicalizacion/ferias	Sitio con ferias del agricultor del país (TCU, UCR).	Farmers' markets directory (UCR community service project).	gh
+oss	bUCR	https://github.com/simovilab/bucr-web	Sitio del bus interno de la UCR.	UCR internal bus website.	gh
+oss	Buses GTFS	https://github.com/tropicalizacion/buses	Información GTFS del transporte público.	GTFS data for public transport.	gh
+oss	Cofiblocks	https://github.com/Vagabonds-Labs/cofiblocks	Marketplace de café con Starknet.	Coffee marketplace on Starknet.	gh
+oss	pokeke-calculator	https://github.com/pauloarayasantiago/pokeke-calculator	Calculadora de costos de importar cajas de cartas desde Japón.	Cost calculator for importing card boxes from Japan.	gh
+oss	ExpoGenio2025	https://github.com/ceshez/ExpoGenio2025	Constructor visual de sitios para PYMEs.	Visual site builder for small businesses.	gh
+oss	MatriculaLibre	https://github.com/EmmanuelPerezP/MatriculaLibre	Extensión de Chrome para matrícula del TEC (2020).	Chrome extension to help TEC enrollment (2020).	gh
+com	Ethereum Costa Rica (sitio)	https://github.com/Ethereum-Costa-Rica/ethereum.cr	Sitio oficial de la comunidad Ethereum Costa Rica.	Official site of the Ethereum Costa Rica community.	gh

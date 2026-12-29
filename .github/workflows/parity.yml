@@ -1,0 +1,17 @@
+name: Paridad ES/EN / ES-EN parity
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: README.md y README.en.md con los mismos enlaces
+        run: python3 scripts/check_parity.py
