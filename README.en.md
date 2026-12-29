@@ -80,7 +80,7 @@ English · [Español](README.md)
 - [instaladoresFirmaDigitalCR](https://github.com/luisza/instaladoresFirmaDigitalCR): Digital-signature installers for Linux. ✅ 2026-12
 - [lector_Android (cédula)](https://github.com/cedulacr/lector_Android): Android app to read the cédula's PDF417 code (2019). ✅ 2026-12
 - [Python-Datos-Cedula-Costa-Rica](https://github.com/lateraluz/Python-Datos-Cedula-Costa-Rica): Extract data from the cédula PDF417 code with Python (no changes since 2023). ✅ 2026-12
-- [pymexpress](https://github.com/mojitowp/pymexpress): PHP client for the Correos Pymexpress web service. ✅ 2026-12
+- [pymexpress](https://github.com/mojitowp/pymexpress): PHP client for the Correos Pymexpress web service (no changes since 2024). ✅ 2026-12
 - [costa-rica-law](https://github.com/lexifina/costa-rica-law): The country's legislation as git history. ✅ 2026-12
 - [Horariu](https://github.com/UCR-Projects/Horariu): Generates conflict-free class schedules (UCR). ✅ 2026-12
 
