@@ -6,3 +6,6 @@ max_concurrency = 4
 retry_wait_time = 5
 # 403: algunos sitios de gobierno bloquean bots pero existen (se revisan a mano al agregarlos)
 accept = ["200..=299", "403"]
+# Sitios de gobierno que responden desde Costa Rica pero bloquean las IPs de los runners de GitHub
+# (verificados a mano desde CR). Se revisan manualmente al agregarlos o cada cierto tiempo.
+exclude = ['^https://www\.sicop\.go\.cr/$', '^https://www\.snitcr\.go\.cr/$']

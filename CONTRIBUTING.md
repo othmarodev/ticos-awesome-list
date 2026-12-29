@@ -15,7 +15,7 @@ Gracias por sumar. Para que la lista siga siendo útil, cada enlace debe cumplir
 1. Edita `README.md` y `README.en.md` con el mismo enlace, en la misma sección. El formato es:
    `- [Nombre](url): descripción. ✅ AAAA-MM`
 2. Abre un PR. Dos checks corren solos: verificación de enlaces y paridad entre los dos archivos.
-3. Si un enlace bloquea bots (403) pero existe, dilo en el PR.
+3. Si un enlace bloquea bots (403) o solo responde desde Costa Rica, dilo en el PR; se agrega a `exclude` en `.lychee.toml` y se verifica a mano.
 
 ## English
 
@@ -32,4 +32,4 @@ Thanks for contributing. Every link must meet these rules:
 1. Edit `README.md` and `README.en.md` with the same link in the same section. Format:
    `- [Name](url): description. ✅ YYYY-MM`
 2. Open a PR. Two checks run automatically: link verification and parity between the two files.
-3. If a link blocks bots (403) but exists, say so in the PR.
+3. If a link blocks bots (403) or only answers from Costa Rica, say so in the PR; it gets added to `exclude` in `.lychee.toml` and checked by hand.
