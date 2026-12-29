@@ -89,7 +89,6 @@ English · [Español](README.md)
 ## Communities and events
 
 - [Comunidad de Software Libre UCR](https://softwarelibre.ucr.ac.cr/): Free-software community at the University of Costa Rica. ✅ 2026-12
-- [DevOps + Cloud Native Costa Rica](https://github.com/CRDevOpsCloudNative/comunidad): DevOps and Cloud Native community docs. ✅ 2026-12
 - [web3cr](https://web3cr.com/): Costa Rican web3 community. ✅ 2026-12
 - [San Carlos R User Group](https://github.com/SCRUG/SCRUG.github.io): R user group of the northern zone. ✅ 2026-12
 - [Papers We Love Costa Rica](https://github.com/papers-we-love/costa-rica): Local Papers We Love chapter. ✅ 2026-12
