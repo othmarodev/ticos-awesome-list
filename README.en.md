@@ -88,7 +88,6 @@ English · [Español](README.md)
 
 ## Communities and events
 
-- [Costa Rica JS](https://github.com/costaricajs/costaricajs.github.io): Costa Rica JavaScript blog and community. ✅ 2026-12
 - [Comunidad de Software Libre UCR](https://softwarelibre.ucr.ac.cr/): Free-software community at the University of Costa Rica. ✅ 2026-12
 - [DevOps + Cloud Native Costa Rica](https://github.com/CRDevOpsCloudNative/comunidad): DevOps and Cloud Native community docs. ✅ 2026-12
 - [web3cr](https://web3cr.com/): Costa Rican web3 community. ✅ 2026-12

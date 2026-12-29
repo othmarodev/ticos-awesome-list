@@ -88,7 +88,6 @@
 
 ## Comunidades y eventos
 
-- [Costa Rica JS](https://github.com/costaricajs/costaricajs.github.io): Blog y comunidad de JavaScript de Costa Rica. ✅ 2026-12
 - [Comunidad de Software Libre UCR](https://softwarelibre.ucr.ac.cr/): Comunidad de software libre de la Universidad de Costa Rica. ✅ 2026-12
 - [DevOps + Cloud Native Costa Rica](https://github.com/CRDevOpsCloudNative/comunidad): Documentación de la comunidad DevOps y Cloud Native. ✅ 2026-12
 - [web3cr](https://web3cr.com/): Comunidad web3 de Costa Rica. ✅ 2026-12
