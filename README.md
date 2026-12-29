@@ -83,6 +83,7 @@
 - [pymexpress](https://github.com/mojitowp/pymexpress): Cliente PHP del web service Pymexpress de Correos (sin cambios desde 2024). ✅ 2026-12
 - [costa-rica-law](https://github.com/lexifina/costa-rica-law): La legislación del país como historial de git. ✅ 2026-12
 - [Horariu](https://github.com/UCR-Projects/Horariu): Genera horarios de clases sin choques (UCR). ✅ 2026-12
+- [ixpantia](https://github.com/ixpantia): Consultora de ciencia de datos con más de 50 repos abiertos; destaca faucet, para desplegar aplicaciones R. ✅ 2026-12
 
 ## Comunidades y eventos
 
